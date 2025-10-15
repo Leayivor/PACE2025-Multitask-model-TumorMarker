@@ -1,0 +1,13 @@
+# Add here additional packages not included in the base docker
+torch>=2.0.0
+torchvision>=0.15.0
+timm==1.0.15
+
+# Image processing
+Pillow==11.2.1
+numpy==1.26.4
+opencv-python==4.11.0.86
+
+# Data handling
+pandas==2.2.3
+tqdm==4.67.1
